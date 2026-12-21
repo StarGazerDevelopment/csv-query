@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-query"
+version = "1.0.0"
+description = "Zero-dependency SQL-subset query engine for CSV files: SELECT/WHERE/LIKE/IN/GROUP BY aggregates/ORDER BY/LIMIT, table/CSV/JSON/Markdown output (stdlib only)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+csv-query = "csv_query.cli:main"
